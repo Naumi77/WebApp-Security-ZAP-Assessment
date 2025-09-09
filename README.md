@@ -39,17 +39,6 @@ Both reports include vulnerability details, evidence placeholders, and remediati
 - **GitHub Pages** – For hosting reports (optional)
 
 ---
-
-## 🎥 Proof of Work
-Video demo showcasing:
-1. Running OWASP ZAP scan  
-2. Reviewing results (High, Medium, Low)  
-3. Exporting the report  
-
-👉 *(Insert video link once uploaded)*
-
----
-
 ## 🚀 How I Did It
 1. Set up **OWASP ZAP** and targeted `https://owasp.org`.  
 2. Performed automated scans and reviewed alerts.  
@@ -61,5 +50,5 @@ Video demo showcasing:
 
 ## 📬 Contact
 👤 **Naumi K. Muithya**  
-🔗 [LinkedIn](https://linkedin.com/in/your-profile)  
-📧 Email: your.naumimuithya59@gmail.com
+🔗 [LinkedIn]www.linkedin.com/in/naumi-kavili  
+📧 Email:naumimuithya59@gmail.com
